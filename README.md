@@ -8,12 +8,12 @@
 *Fast. Unseen. Always moving.*  
 A local-first, zero-ad traffic camera & road awareness companion for Android and Android Auto.
 
-[![Platform](https://img.shields.io/badge/Android-8.0%2B-0B0D12?style=flat-square&logo=android&logoColor=white)](https://github.com/danielweipinglee/kuroshio/releases/latest)
+[![Platform](https://img.shields.io/badge/Android-8.0%2B-0B0D12?style=flat-square&logo=android&logoColor=white)](https://github.com/KuroshioLabsCo/kuroshio/releases/latest)
 [![Android Auto](https://img.shields.io/badge/Android%20Auto-Music--Safe-0B0D12?style=flat-square)](#android-auto-setup)
 [![Telemetry](https://img.shields.io/badge/GPS%20Telemetry-Zero-0B0D12?style=flat-square)](docs/privacy-policy.html)
 [![Coverage](https://img.shields.io/badge/Coverage-SF%20Bay%20Area-0B0D12?style=flat-square)](#coverage)
 
-[**⬇ Download Latest APK**](https://github.com/danielweipinglee/kuroshio/releases/latest) · [**App Preview**](#interface-preview) · [**Install & Android Auto Guide**](#installation) · [**FAQ**](#faq) · [**Privacy Policy**](docs/privacy-policy.html) · [**Terms**](docs/terms-of-use.html)
+[**⬇ Download Latest APK**](https://github.com/KuroshioLabsCo/kuroshio/releases/latest) · [**App Preview**](#interface-preview) · [**Install & Android Auto Guide**](#installation) · [**FAQ**](#faq) · [**Privacy Policy**](docs/privacy-policy.html) · [**Terms**](docs/terms-of-use.html)
 
 </div>
 
@@ -73,7 +73,7 @@ Most road-alert apps are packed with ads, subscriptions, telemetry, or noisy fal
 ## Installation
 
 ### 1. Download & Verify the Signed APK
-1. Grab the latest `kuroshio-v1.0.0-beta.2.apk` and `SHA256SUMS.txt` from [**GitHub Releases**](https://github.com/danielweipinglee/kuroshio/releases/latest).
+1. Grab the latest `kuroshio-v1.0.0-beta.2.apk` and `SHA256SUMS.txt` from [**GitHub Releases**](https://github.com/KuroshioLabsCo/kuroshio/releases/latest).
 2. *(Optional, recommended)* Verify integrity before installing:
    ```bash
    shasum -a 256 -c SHA256SUMS.txt
