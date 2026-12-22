@@ -82,6 +82,11 @@ jobs:
           test -f "$APK" || { echo "::error::No signed APK was built."; exit 1; }
           APKSIGNER=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
           cert() { "$APKSIGNER" verify --print-certs "$1" | grep 'certificate SHA-256 digest' | head -1; }
+          AAPT2=$(ls "$ANDROID_HOME"/build-tools/*/aapt2 | sort -V | tail -1)
+          if ! "$AAPT2" dump resources "$APK" | grep -q "string/google_app_id"; then
+            echo "::error::APK has no Firebase config (google-services.json missing). Community Pool would not work."
+            exit 1
+          fi
           NEW=$(cert "$APK")
           PREV_TAG=$(gh release list -R "$GITHUB_REPOSITORY" --limit 1 --json tagName -q '.[0].tagName')
           if [ -n "$PREV_TAG" ]; then
