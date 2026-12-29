@@ -117,7 +117,7 @@ Kuroshio ships with a **music-safe Android Auto companion** that works on real c
 <details>
 <summary><b>Does Kuroshio upload my GPS location or driving history?</b></summary>
 <br/>
-Not unless you choose to. All camera proximity, heading, and speed calculations run on your phone, and your full route never leaves it. If you turn on sharing, a report you send can include about 60 seconds of location and speed, so we can fix the alert. If you opt in to the Community Pool, local proximity pass receipts stay on-device, expire automatically after 24 hours, and can be wiped anytime in <b>Settings → Community Data &amp; Privacy → Delete Data</b>.
+Not unless you choose to. All camera proximity, heading, and speed calculations run on your phone, and your full route never leaves it. If you turn on <b>Help improve alerts</b>, the app shares about 60 seconds of location and speed around each camera you pass or get an alert for, so we can check and fix alerts. If you opt in to the Community Pool, local proximity pass receipts stay on-device, expire automatically after 24 hours, and can be wiped anytime in <b>Settings → Community Data &amp; Privacy → Delete Data</b>.
 </details>
 
 <details>
