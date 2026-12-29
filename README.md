@@ -21,7 +21,7 @@ A local-first, zero-ad traffic camera & road awareness companion for Android and
 
 ## What Is Kuroshio?
 
-Most road-alert apps are packed with ads, subscriptions, telemetry, or noisy false alarms triggered by cameras facing the opposite lane or sitting on an adjacent side street.
+Most road-alert apps are packed with ads, telemetry, or noisy false alarms triggered by cameras facing the opposite lane or sitting on an adjacent side street.
 
 **Kuroshio** is a minimalist, high-craft background companion built for drivers who already use **Google Maps**, **Waze**, **Metrolist**, **YouTube Music**, or **Spotify**. You turn it on, put it in the background (or open it on Android Auto), and forget it exists until you actually approach a camera or saved spot on *your* road and *your* direction of travel.
 
