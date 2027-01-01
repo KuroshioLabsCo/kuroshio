@@ -6,14 +6,13 @@
 **`koo-roh-SHEE-oh`**
 
 *Fast. Unseen. Always moving.*  
-A local-first, zero-ad traffic camera & road awareness companion for Android and Android Auto.
+A local-first, zero-ad traffic camera & road awareness companion for Android.
 
 [![Platform](https://img.shields.io/badge/Android-8.0%2B-0B0D12?style=flat-square&logo=android&logoColor=white)](https://github.com/KuroshioLabsCo/kuroshio/releases/latest)
-[![Android Auto](https://img.shields.io/badge/Android%20Auto-Music--Safe-0B0D12?style=flat-square)](#android-auto-setup)
 [![GPS sharing](https://img.shields.io/badge/GPS%20Sharing-Off%20by%20Default-0B0D12?style=flat-square)](docs/privacy-policy.html)
 [![Coverage](https://img.shields.io/badge/Coverage-SF%20Bay%20Area-0B0D12?style=flat-square)](#coverage)
 
-[**⬇ Download Latest APK**](https://github.com/KuroshioLabsCo/kuroshio/releases/latest) · [**App Preview**](#interface-preview) · [**Install & Android Auto Guide**](#installation) · [**FAQ**](#faq) · [**Privacy Policy**](docs/privacy-policy.html) · [**Terms**](docs/terms-of-use.html)
+[**⬇ Download Latest APK**](https://github.com/KuroshioLabsCo/kuroshio/releases/latest) · [**App Preview**](#interface-preview) · [**Install Guide**](#installation) · [**FAQ**](#faq) · [**Privacy Policy**](docs/privacy-policy.html) · [**Terms**](docs/terms-of-use.html)
 
 </div>
 
@@ -23,7 +22,7 @@ A local-first, zero-ad traffic camera & road awareness companion for Android and
 
 Most road-alert apps are packed with ads, telemetry, or noisy false alarms triggered by cameras facing the opposite lane or sitting on an adjacent side street.
 
-**Kuroshio** is a minimalist, high-craft background companion built for drivers who already use **Google Maps**, **Waze**, **Metrolist**, **YouTube Music**, or **Spotify**. You turn it on, put it in the background (or open it on Android Auto), and forget it exists until you actually approach a camera or saved spot on *your* road and *your* direction of travel.
+**Kuroshio** is a minimalist, high-craft background companion built for drivers who already use **Google Maps**, **Waze**, **Metrolist**, **YouTube Music**, or **Spotify**. You turn it on, put it in the background, and forget it exists until you actually approach a camera or saved spot on *your* road and *your* direction of travel.
 
 <p align="center">
   <img src="assets/kuroshio-workflow.svg" alt="How Kuroshio works on-device" width="100%" />
@@ -61,7 +60,7 @@ Most road-alert apps are packed with ads, telemetry, or noisy false alarms trigg
 | Area | What You Get |
 | --- | --- |
 | **Direction-Aware Alerts** | Filters by heading, approach angle, and lateral offset so opposite-direction lanes and parallel streets stay quiet. |
-| **Speed-Adaptive Lead Window** | Automatically scales warning distance with your speed (`12s / 18s / 25s`), with optional speed-buffer escalation (`+0 / +5 / +8 / +10 mph`) and *Only Alert When Speeding*. |
+| **Speed-Adaptive Lead Window** | Automatically scales warning distance with your speed (`12s / 18s / 25s / 35s`), with optional speed-buffer escalation (`+0 / +5 / +8 / +10 mph`) and *Only Alert When Speeding*. |
 | **Audio-First Coexistence** | Independent alert volume slider, 12 voice languages, and your choice of **Lower Music**, **Pause Music**, or **Keep Same** alongside Maps, Metrolist, YouTube Music, or Spotify. |
 | **Floating Mini-Gauge** | Optional draggable speed pill (`Small / Medium / Large`) that auto-floats over Google Maps or Waze when you switch apps. |
 | **My Spots (Private by Default)** | Save personal awareness zones with 1 tap while driving (heading auto-logged, editable anytime to `NB / SB / EB / WB / Both Ways`). |
@@ -73,7 +72,7 @@ Most road-alert apps are packed with ads, telemetry, or noisy false alarms trigg
 ## Installation
 
 ### 1. Download & Verify the Signed APK
-1. Grab the latest `kuroshio-v1.0.0-beta.2.apk` and `SHA256SUMS.txt` from [**GitHub Releases**](https://github.com/KuroshioLabsCo/kuroshio/releases/latest).
+1. Grab the latest `kuroshio-v….apk` and `SHA256SUMS.txt` from [**GitHub Releases**](https://github.com/KuroshioLabsCo/kuroshio/releases/latest).
 2. *(Optional, recommended)* Verify integrity before installing:
    ```bash
    shasum -a 256 -c SHA256SUMS.txt
@@ -83,29 +82,17 @@ Most road-alert apps are packed with ads, telemetry, or noisy false alarms trigg
 
 ---
 
-## Android Auto Setup
+## In the Car
 
-Kuroshio ships with a **music-safe Android Auto companion** that works on real car head units when sideloaded — without hijacking **Metrolist**, **YouTube Music**, **Spotify**, or steering-wheel media buttons.
+Start Kuroshio on your phone before you drive. Voice alerts play through your car speakers alongside Google Maps, Waze, Android Auto and your music.
 
-<p align="center">
-  <img src="assets/android-auto-setup.svg" alt="Android Auto Sideload Setup" width="100%" />
-</p>
-
-1. On your phone, open **Settings → Connected devices → Android Auto**.
-2. Scroll to the bottom and tap **Version** 10 times → tap **OK** to unlock Developer settings.
-3. Tap **⋮ (top right) → Developer settings** and check **Unknown sources**.
-4. Return to **Customize launcher** and make sure **Kuroshio** is checked.
-
-**Using Kuroshio in the car:**
-- Open **Kuroshio** from the Android Auto launcher → tap **Start Kuroshio** (you'll hear *"Kuroshio active"*).
-- Switch back to Google Maps and your music app — spoken warnings and heads-up alert cards continue running in the background.
-- Tap **+ Mark Spot Here** anytime to log a new personal spot with your current heading, or **Test Alerts (Bay Area)** while parked to preview voice and alert volume.
+Kuroshio has no screen of its own in Android Auto. An earlier beta did, and it could keep your music from starting when the car connected, so it was removed.
 
 ---
 
 ## Coverage
 
-- **Current Verified Region:** SF Bay Area — **San Francisco, San José, Oakland, Fremont, Daly City, Newark, and Millbrae**.
+- **Current Region:** SF Bay Area — **San Francisco, San José, Oakland, Fremont, Daly City, Newark, and Millbrae**.
 - **Decommissioned Layer:** Toggleable on the map for transparency; never triggers audio alerts.
 - **Database Updates:** Tap **Settings → Check for Camera Updates** anytime to pull the latest curated bundle.
 - **Spot a Missing or Removed Camera?** Submit it inside the app via **Map → Report** or open a [Camera Report issue](.github/ISSUE_TEMPLATE/camera_report.md).
@@ -121,15 +108,15 @@ Not unless you choose to. All camera proximity, heading, and speed calculations 
 </details>
 
 <details>
-<summary><b>Will Kuroshio pause or fight with Metrolist, YouTube Music, or Spotify on Android Auto?</b></summary>
+<summary><b>Will Kuroshio pause or fight with Metrolist, YouTube Music, or Spotify?</b></summary>
 <br/>
-No. Kuroshio's Android Auto companion never claims permanent media playback focus and leaves steering-wheel media controls attached to your music app. During a 2-second spoken camera warning, it follows your chosen Audio Focus setting (<i>Lower Music</i>, <i>Pause Music</i>, or <i>Keep Same</i>) and restores audio immediately afterward.
+No. Your steering-wheel media controls stay with your music app. During a short spoken camera warning, Kuroshio follows your chosen Audio Focus setting (<i>Lower Music</i>, <i>Pause Music</i>, or <i>Keep Same</i>) and restores audio immediately afterward.
 </details>
 
 <details>
 <summary><b>Why is it distributed via GitHub Releases instead of Google Play right now?</b></summary>
 <br/>
-Kuroshio is currently in fast-moving public beta for Bay Area drivers and Android Auto enthusiasts. Distributing signed APKs with published SHA-256 checksums lets early testers get updates immediately with zero ads or paywalls.
+Kuroshio is currently in fast-moving public beta for Bay Area drivers. Distributing signed APKs with published SHA-256 checksums lets early testers get updates immediately with zero ads or paywalls.
 </details>
 
 <details>
