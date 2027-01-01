@@ -1,6 +1,6 @@
 ---
 name: Bug Report
-about: Report a crash, audio issue, or Android Auto glitch
+about: Report a crash, audio issue, or anything else that looks wrong
 title: "[Bug] "
 labels: bug
 ---
@@ -8,8 +8,8 @@ labels: bug
 **Device & OS**
 - Phone model: (e.g., Pixel 9 Pro Fold)
 - Android version: (e.g., Android 15)
-- Kuroshio version: (e.g., `v1.0.0-beta.2`)
-- Using Android Auto? (Yes / No — car/head unit model if Yes)
+- Kuroshio version: (Settings › Help & About)
+- Connected to the car? (No / Bluetooth / Android Auto)
 
 **What happened?**
 A clear, concise description of the issue.
